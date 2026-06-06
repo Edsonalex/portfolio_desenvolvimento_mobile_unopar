@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name" translatable="false">HamburgueriaZ</string>
+    <string name="logo_da_hamburgueria" translatable="false">Logo da hamburgueria</string>
+    <string name="nome" translatable="false">Nome</string>
+    <string name="bacon" translatable="false">Bacon</string>
+    <string name="queijo" translatable="false">Queijo</string>
+    <string name="onion_rings" translatable="false">Onion Rings</string>
+    <string name="faca_seu_pedido" translatable="false">FAÇA SEU PEDIDO!</string>
+    <string name="quantidade" translatable="false">QUANTIDADE</string>
+    <string name="decremento" translatable="false">-</string>
+    <string name="quantidade_inicial" translatable="false">1</string>
+    <string name="incremento" translatable="false">+</string>
+    <string name="resumo_do_pedido" translatable="false">RESUMO DO PEDIDO</string>
+    <string name="valor_sem_pedido" translatable="false">R$ 0</string>
+    <string name="fazer_pedido" translatable="false">FAZER PEDIDO</string>
+    <string name="preco_formatado" translatable="false">R$ %.2f</string>
+    <string name="sim" translatable="false">Sim</string>
+    <string name="nao" translatable="false">Não</string>
+    <string name="erro_nome_vazio" translatable="false">Por favor, digite seu nome</string>
+    <string name="email_assunto" translatable="false">Pedido de %s</string>
+    <string name="email_nao_encontrado" translatable="false">Nenhum app de email instalado</string>
+    <string name="adicionais" translatable="false">ADICIONAIS</string>
+    <string name="cancelar_pedido" translatable="false">CANCELAR PEDIDO</string>
+    <string name="confirmar_cancelamento_msg" translatable="false">Tem certeza que deseja cancelar o %1$s?</string>
+    <string name="email_assunto_cancelamento" translatable="false">Cancelamento de Pedido - %s</string>
+</resources>

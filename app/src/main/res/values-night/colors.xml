@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores ajustadas para o Modo Escuro -->
+    <color name="burger_background">#121212</color>
+    <color name="burger_brown">#D7CCC8</color> <!-- Um marrom bem claro para contraste no escuro -->
+    <color name="burger_text_summary">#BDBDBD</color>
+</resources>

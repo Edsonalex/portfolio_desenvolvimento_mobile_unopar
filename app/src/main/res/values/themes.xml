@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema Base usando MaterialComponents para botões e inputs modernos -->
+    <style name="Theme.HamburgueriaZ" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Cores principais -->
+        <item name="colorPrimary">@color/burger_red</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Cores secundárias/acentuação -->
+        <item name="colorSecondary">@color/burger_orange</item>
+        <item name="colorSecondaryVariant">@color/burger_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Fundo da aplicação -->
+        <item name="android:windowBackground">@color/burger_background</item>
+
+        <!-- Estilização de Status Bar -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>

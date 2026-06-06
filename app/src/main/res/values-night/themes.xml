@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema de Modo Escuro -->
+    <style name="Theme.HamburgueriaZ" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Cores principais para o modo escuro -->
+        <item name="colorPrimary">@color/burger_red</item>
+        <item name="colorPrimaryVariant">#B71C1C</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Cores secundárias -->
+        <item name="colorSecondary">@color/burger_orange</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Fundo em modo escuro (Cinza muito escuro para contraste confortável) -->
+        <item name="android:windowBackground">#121212</item>
+
+        <!-- Cor dos textos principais do sistema -->
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">#BDBDBD</item>
+    </style>
+</resources>

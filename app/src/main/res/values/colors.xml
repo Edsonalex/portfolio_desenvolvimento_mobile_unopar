@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta inspirada em Hamburgueria (Cores quentes e apetitosas) -->
+    <color name="burger_red">#D32F2F</color> <!-- Ketchup/Carne ao ponto -->
+    <color name="burger_orange">#F57C00</color> <!-- Queijo Cheddar -->
+    <!-- Mostarda/Queijo Prato -->
+    <color name="burger_brown">#5D4037</color> <!-- Pão tostado/Grelha -->
+    <color name="burger_background">#FFF8E1</color> <!-- Creme suave para o fundo -->
+    <color name="burger_text_summary">#555555</color>
+
+    <!-- Cores Padrão Material -->
+    <color name="primary_dark">#B71C1C</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
